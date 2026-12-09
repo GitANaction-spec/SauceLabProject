@@ -1,0 +1,40 @@
+15. Final project structure
+After creating all the files, your final project should look like this:
+text
+ShopEase-Automation/
+│
+├── config/
+│   └── playwright.config.ts
+│
+├── src/
+│   ├── pages/
+│   │   ├── LoginPage.ts
+│   │   ├── InventoryPage.ts
+│   │   ├── CartPage.ts
+│   │   └── CheckoutPage.ts
+│   │
+│   ├── fixtures/
+│   │   └── test-fixtures.ts
+│   │
+│   └── test-data/
+│       └── credentials.ts
+│
+├── tests/
+│   ├── login.spec.ts
+│   ├── inventory.spec.ts
+│   ├── cart.spec.ts
+│   └── checkout.spec.ts
+│
+├── test-results/
+│
+├── playwright-report/
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── Jenkinsfile
+└── README.md
+Framework implementation complete

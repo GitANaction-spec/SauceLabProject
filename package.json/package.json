@@ -1,0 +1,21 @@
+{
+"name":"shopease-automation",
+"version":"1.0.0",
+"description":"ShopEase Automation",
+"private" :true,
+"scripts":{
+    "test": "playwright test --config=config/playwright.ocnfig.ts",
+    "test:headed":"playwright test --ocnfig=config/playwright.config.ts --headed",
+    "test:debug": "playwright test --config=config/playwright.config.ts --debug",
+    "test:login":"playwright test --config=config/playwright.config.ts tests/login.spec.ts",
+    "@smoke" : "playwright show-report playwright-report"
+},
+"devDependencies":{
+    "@playwright/test":"1.57.0",
+    "@types/node":"22.0.0",
+    "@dotenv":"16.4.7",
+    "ts-node":"10.9.0",
+    "typesrcipt":"5.7.0"
+}
+
+}
